@@ -1,11 +1,23 @@
-name: My First Project
-version: 1.0
-language: Android
-developer: Student
+# Student Management System Configuration
+
+project:
+  name: Student Management System
+  version: 1.0.0
+  description: A simple student management project
+  language: HTML
+  status: Active
+
+developer:
+  role: Student
+  experience: Beginner
 
 features:
-  - Home Screen
-  - Login Page
-  - Welcome Message
+  - Student Registration
+  - Student Login
+  - Profile Management
+  - View Student Details
 
-status: Active
+settings:
+  theme: Light
+  responsive: true
+  security: enabled
