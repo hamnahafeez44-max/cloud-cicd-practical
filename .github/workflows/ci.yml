@@ -1,0 +1,11 @@
+name: My First Project
+version: 1.0
+language: Android
+developer: Student
+
+features:
+  - Home Screen
+  - Login Page
+  - Welcome Message
+
+status: Active
